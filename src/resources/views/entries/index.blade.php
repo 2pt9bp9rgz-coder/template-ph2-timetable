@@ -15,7 +15,7 @@
         @php
             $dayNames = [1 => '月', 2 => '火', 3 => '水', 4 => '木', 5 => '金'];
         @endphp
-        <table border="1" cellpadding="4">
+        <table border ="1" cellpadding="4">
             <tr>
                 <th>曜日</th>
                 <th>時限</th>
@@ -28,6 +28,7 @@
                     <td>{{ $entry->period }}</td>
                     <td>{{ $entry->title }}</td>
                     <td>{{ $entry->room }}</td>
+                    
                 </tr>
             @endforeach
         </table>
